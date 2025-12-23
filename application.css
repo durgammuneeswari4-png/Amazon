@@ -1,0 +1,351 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+    width: 100vw;
+}
+#navbar{
+    height: 75px;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    /* position: fixed;
+    top: 0px; */
+}
+.logo{
+   height: inherit;
+   width: 10%;
+   display: flex;
+   justify-content: center;
+}
+.location{
+    width: 14%;  
+      height: inherit;
+    font-size: 18px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.location >div >p:first-child{
+    color: rgb(196, 187, 187);
+    font-size: 13px;
+    font-family: sans-serif;
+}
+.location >div >p:last-child{
+     font-size: 13px;
+    font-family: sans-serif;
+}
+.search{
+    height: inherit;
+    width: 46%;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search >input{
+    width: 90%;
+    height: 40px;
+    font-size: 17px;
+    border: none;
+    padding-left:8px ;
+}
+.search >div{
+    background-color: grey;
+    height: 40px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px 0px 0px 5px;
+    gap: 5px;
+}
+.search > i{
+    background-color: orange;
+    height: 40px;
+    width: 45px;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0px 5px 5px 0px;
+}
+.search >div>i{
+        font-size: 10px;
+    color: black;
+}
+.details{
+    height: inherit;
+    width: 29%;
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+}
+.details >div:first-child{
+    color: white;
+      display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+.details > div:first-child>p >i,.details >div:nth-child(2)>p>i,.location>i{
+    font-size: 10px;
+    color: grey;
+    gap: 5px;
+}
+.location>i{
+    font-size: 18px;
+}
+.details >div:nth-child(2){
+    color: white;
+    font-family: sans-serif;
+}
+.details >div:nth-child(2)>p{
+    font-size: 12px;
+}
+
+.details >div:nth-child(2)>p:last-child{
+    font-size: 15px;
+    font-weight: bold;
+}
+.details>div:nth-child(3){
+    color: white;
+}
+.details >div:last-child>i {
+     font-size: 25px;
+     color: white;
+}
+.details>div:last-child{
+    color: white;
+    display: flex;
+    align-items: end;
+    font-family:sans-serif;
+}
+span{
+    width: 100vw;
+    /* gap: 4px; */
+}
+ #concept{
+    height: 35px;
+    width: 100vw;
+    background-color:rgb(35,47,62) ;
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center; */
+    color: white;
+    font-size: 16px;
+    font-family: sans-serif;
+}
+#concept >div:first-child{
+    height: inherit;
+    width: 100%;
+    display: flex;
+    justify-content:  space-evenly;
+    align-items: center;
+    /* gap: 45px; */
+
+}
+#concept>div:first-child>span:nth-child(2)>i,#concept>div:first-child>span:nth-child(10)>i{
+      font-size: 10px;
+    color: grey;   
+}
+#concept>div>span:first-child{
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+
+.bg{
+    background-image: url(https://images-eu.ssl-images-amazon.com/images/G/31/LEO/Jupiterphase1/RewardsPC_2X_-_3000x1200._CB799265737_.jpg);
+    width: 100vw;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    height: 500px;
+    background-size: contain;
+    background-position: center;
+}
+.cards{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: -280px;
+    width: 100%;
+}
+.cards>div,.cards2>div,.cards3>div{
+  height: 500px;
+    width: 350px;
+    background-color: white;
+    font-family: sans-serif;
+    padding: 15px;
+    box-shadow: 0 0 5px 0 gray;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-around;
+}
+
+.phones{
+    background-color: rgb(212, 196, 196);
+    height: inherit;
+    width: 100%;
+    overflow: auto;
+}
+.phones>img{
+    height: 200px;
+    width: 200px;
+}
+.cards>div>main,.cards2>div>main{
+    display: grid;
+    grid-template-columns: 150px 150px;
+    row-gap: 30px;
+    column-gap: 20px;
+}
+.cards >div>h1,.cards2>div>h1,.cards3>div>h1{
+    font-size: 23px;
+}
+figcaption{
+    font-size: 12px;
+}
+a{
+    text-decoration: none;
+    color: blue;
+    margin-top: 10px;
+    
+}
+.cards2,.cards3,.cards4{
+     display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+.cards3>div{
+    background-color: rgb(241, 236, 236);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cards3>div>main>figure>p>b{
+    background-color: rgb(167, 6, 6);
+    border:5px solid rgb(167, 6, 6);
+    color: white;
+
+    border-radius: 3px;
+}
+ .cards3>div>main>figure>p{
+    color: rgb(167, 6, 6);
+    font-weight: bold;
+
+    font-family: sans-serif;
+    font-size: 16px;
+}
+.cards3>div>main>figure>b{
+    font-weight: 900px;
+    font-size: x-large;
+}
+
+.footer1{
+  height: 200px;
+  width: 100%;
+  background-color: white;
+  display: grid;
+  grid-row: auto;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid rgb(231, 218, 218);
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.footer1>div{
+    background-color: yellow;
+    border-radius: 50px;
+    height: 40px;
+    width: 300px;
+    border: none;
+    outline: none;
+    font-size: large;
+    font-weight:bolder;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer1>figcaption{
+        display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer3{
+      height: 500px;
+  background-color:rgb(35,47,62);
+  color: white;
+   padding:100px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.footer2>div:first-child{
+
+    height: 50px; 
+  background-color:rgb(123, 154, 186);
+  color: white;
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: larger;
+    gap: 10px;
+}
+.footer4{
+    height: 100px;
+    border-top: 2px solid white;
+    background-color:rgb(35,47,62) ;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.footer4>main{
+    display: flex;
+    gap: 5px;
+}
+.footer4>main>div:nth-child(1),.footer4>main>div:last-child{
+    height: 50px;
+    width: 200px;
+    border: 1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.footer,.foter,.muni{
+    width: 100vw;
+    height: 90px;
+    background-color: rgb(19, 26, 34);
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+    font-family: sans-serif;
+}
+.footer>div>p,.foter>div>p{
+    font-size: 9px;
+}
+.footer>div>h3,.foter>div>h3{
+    font-size: 11px;
+}
+.foter{
+    height: 60px;
+    }
+.muni{
+    height: 100px;
+
+}
+
+
+
+
+
